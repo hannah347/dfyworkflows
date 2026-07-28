@@ -124,7 +124,7 @@ function Hero() {
             href="#offers"
             className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-6 py-3 text-sm font-semibold hover:bg-muted transition"
           >
-            See what we install
+            Learn more
           </a>
         </div>
         <div className="mt-14 grid grid-cols-3 gap-4 max-w-2xl mx-auto text-left">
