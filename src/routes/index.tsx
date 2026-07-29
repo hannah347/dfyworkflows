@@ -147,51 +147,51 @@ function Hero() {
 function WhatWeDo() {
   const tiers = [
     {
-      name: "Booking Foundation",
+      name: "Essentials",
       price: "$497 setup · $297/mo",
-      tag: "Tier 1",
-      for: "Solo practitioners or 1–2 person studios losing bookings to basic communication gaps.",
+      tag: "Level 1",
+      for: "Solo practitioners or 1–2 person businesses who are losing bookings to basic communication gaps.",
       features: [
-        "Missed-call text-back automation",
+        "Missed-call text-back",
+        "Client win-back campaigns (60/90/180-day triggers)",
         "Two-way SMS + web chat widget",
-        "Appointment reminders & confirmations",
-        "GHL booking calendar integration",
+        "Automated appointment reminders & confirmations",
+        "Simple GHL booking calendar integration",
         "Google review request automation",
       ],
-      problem: "Stop the pure leakage — no strategy required, just plumbing.",
+      problem: "Stop losing money on the calls, no-shows, and missing reviews that are pure leakage — no strategy required, just plumbing.",
     },
     {
-      name: "Growth Engine",
-      price: "$997 setup · $697/mo",
-      tag: "Tier 2 · Most popular",
+      name: "Growth + Retention",
+      price: "$997 setup · $497/mo",
+      tag: "Level 2 · Most popular",
       highlight: true,
-      for: "Established studios (2–6 staff) with steady traffic but no system for retention or referrals.",
+      for: "Established businesses that have steady traffic but no system for retention or referrals.",
       features: [
-        "Everything in Tier 1",
-        "Client win-back (60/90/180-day triggers)",
-        "Birthday & anniversary offers",
+        "Everything in Level 1",
+        "Birthday & anniversary automated offers",
         "Referral request automation",
-        "Lead nurture for un-booked inquiries",
-        "Booking-optimized landing page",
+        "Lead nurture sequence for un-booked inquiries",
+        "Basic website or landing page (booking-optimized, mobile-first)",
         "Monthly performance report",
       ],
-      problem: "Turn one-time clients into repeat clients and convert leads that go cold.",
+      problem: "Turn one-time clients into repeat clients and convert the \"thinking about it\" leads that currently go cold.",
     },
     {
-      name: "Full Studio System",
+      name: "Scaling Partner",
       price: "$1,997 setup · $1,297+/mo",
-      tag: "Tier 3",
-      for: "Multi-location or higher-revenue studios ready to run marketing like a real growth channel.",
+      tag: "Level 3",
+      for: "Multi-location or higher-revenue businesses ready to run marketing like a real growth channel, not an afterthought.",
       features: [
-        "Everything in Tier 2",
-        "Custom site + booking, packages, gift cards, memberships",
+        "Everything in Level 2",
+        "Custom website with full booking, packages, gift cards, memberships",
         "Membership & package retention automation",
         "Paid ad funnels (Meta/Google) into GHL",
         "AI voice/chat receptionist for after-hours",
         "Custom reporting dashboard",
         "Quarterly strategy call",
       ],
-      problem: "Replace scattered tools and manual follow-up with one growth system.",
+      problem: "Replace scattered tools and manual follow-up with one system that runs bookings, retention, and growth together.",
     },
   ];
 
@@ -200,8 +200,8 @@ function WhatWeDo() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeader
           eyebrow="What we do"
-          title="Three systems. Pick the one that fits where you are."
-          subtitle="Each tier builds on the last. Start where the leakage is, scale into growth."
+          title="DFY Workflows is a consulting agency that builds and integrates custom, automated systems that save time and multiply revenue."
+          subtitle="Three levels. Pick the one that fits where you are."
         />
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {tiers.map((t) => (
@@ -256,10 +256,10 @@ function FeatureIcons() {
     { icon: MessageSquare, label: "SMS + chat" },
     { icon: CalendarCheck, label: "Reminders" },
     { icon: Star, label: "Review capture" },
-    { icon: Repeat, label: "Win-back" },
-    { icon: Gift, label: "Birthday offers" },
+    { icon: Repeat, label: "Client win-back" },
+    { icon: Gift, label: "Birthday/anniversary" },
     { icon: Users, label: "Referrals" },
-    { icon: Globe, label: "Landing pages" },
+    { icon: Globe, label: "Landing page" },
     { icon: BarChart3, label: "Reporting" },
     { icon: Bot, label: "AI receptionist" },
   ];
@@ -374,22 +374,23 @@ function SocialProof() {
 function Pricing() {
   const rows = [
     ["Missed-call text-back", true, true, true],
-    ["SMS + chat widget", true, true, true],
-    ["Reminders & confirmations", true, true, true],
-    ["Review automation", true, true, true],
-    ["Win-back campaigns", false, true, true],
+    ["Two-way SMS + web chat", true, true, true],
+    ["Appointment reminders & confirmations", true, true, true],
+    ["Google review requests", true, true, true],
+    ["Client win-back campaigns", true, true, true],
+    ["Birthday/anniversary offers", false, true, true],
     ["Referral automation", false, true, true],
-    ["Lead nurture", false, true, true],
-    ["Landing page", false, true, true],
+    ["Lead nurture sequence", false, true, true],
+    ["Basic website or landing page", false, true, true],
     ["Custom website + e-commerce", false, false, true],
     ["Paid ad funnels", false, false, true],
     ["AI receptionist", false, false, true],
     ["Custom dashboard + quarterly strategy", false, false, true],
   ];
   const tiers = [
-    { name: "Foundation", price: "$497", sub: "+ $297/mo" },
-    { name: "Growth", price: "$997", sub: "+ $697/mo", highlight: true },
-    { name: "Full System", price: "$1,997", sub: "+ $1,297/mo" },
+    { name: "Essentials", price: "$497", sub: "+ $297/mo" },
+    { name: "Growth + Retention", price: "$997", sub: "+ $497/mo", highlight: true },
+    { name: "Scaling Partner", price: "$1,997", sub: "+ $1,297/mo" },
   ];
   return (
     <section id="pricing" className="py-24 md:py-32 bg-surface border-y border-border">
@@ -397,7 +398,7 @@ function Pricing() {
         <SectionHeader
           eyebrow="Packages"
           title="Transparent pricing. Compare at a glance."
-          subtitle="Setup covers install and go-live. Monthly covers hosting, comms, and ongoing tuning."
+          subtitle="Setup covers build and integration. Monthly covers hosting, comms, and ongoing tuning."
         />
         <div className="mt-14 rounded-2xl border border-border bg-card overflow-hidden">
           <div className="grid grid-cols-4 border-b border-border">
