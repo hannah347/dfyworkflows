@@ -147,51 +147,51 @@ function Hero() {
 function WhatWeDo() {
   const tiers = [
     {
-      name: "Booking Foundation",
+      name: "Essentials",
       price: "$497 setup · $297/mo",
-      tag: "Tier 1",
-      for: "Solo practitioners or 1–2 person studios losing bookings to basic communication gaps.",
+      tag: "Level 1",
+      for: "Solo practitioners or 1–2 person businesses who are losing bookings to basic communication gaps.",
       features: [
-        "Missed-call text-back automation",
+        "Missed-call text-back",
+        "Client win-back campaigns (60/90/180-day triggers)",
         "Two-way SMS + web chat widget",
-        "Appointment reminders & confirmations",
-        "GHL booking calendar integration",
+        "Automated appointment reminders & confirmations",
+        "Simple GHL booking calendar integration",
         "Google review request automation",
       ],
-      problem: "Stop the pure leakage — no strategy required, just plumbing.",
+      problem: "Stop losing money on the calls, no-shows, and missing reviews that are pure leakage — no strategy required, just plumbing.",
     },
     {
-      name: "Growth Engine",
-      price: "$997 setup · $697/mo",
-      tag: "Tier 2 · Most popular",
+      name: "Growth + Retention",
+      price: "$997 setup · $497/mo",
+      tag: "Level 2 · Most popular",
       highlight: true,
-      for: "Established studios (2–6 staff) with steady traffic but no system for retention or referrals.",
+      for: "Established businesses that have steady traffic but no system for retention or referrals.",
       features: [
-        "Everything in Tier 1",
-        "Client win-back (60/90/180-day triggers)",
-        "Birthday & anniversary offers",
+        "Everything in Level 1",
+        "Birthday & anniversary automated offers",
         "Referral request automation",
-        "Lead nurture for un-booked inquiries",
-        "Booking-optimized landing page",
+        "Lead nurture sequence for un-booked inquiries",
+        "Basic website or landing page (booking-optimized, mobile-first)",
         "Monthly performance report",
       ],
-      problem: "Turn one-time clients into repeat clients and convert leads that go cold.",
+      problem: "Turn one-time clients into repeat clients and convert the \"thinking about it\" leads that currently go cold.",
     },
     {
-      name: "Full Studio System",
+      name: "Scaling Partner",
       price: "$1,997 setup · $1,297+/mo",
-      tag: "Tier 3",
-      for: "Multi-location or higher-revenue studios ready to run marketing like a real growth channel.",
+      tag: "Level 3",
+      for: "Multi-location or higher-revenue businesses ready to run marketing like a real growth channel, not an afterthought.",
       features: [
-        "Everything in Tier 2",
-        "Custom site + booking, packages, gift cards, memberships",
+        "Everything in Level 2",
+        "Custom website with full booking, packages, gift cards, memberships",
         "Membership & package retention automation",
         "Paid ad funnels (Meta/Google) into GHL",
         "AI voice/chat receptionist for after-hours",
         "Custom reporting dashboard",
         "Quarterly strategy call",
       ],
-      problem: "Replace scattered tools and manual follow-up with one growth system.",
+      problem: "Replace scattered tools and manual follow-up with one system that runs bookings, retention, and growth together.",
     },
   ];
 
@@ -200,8 +200,8 @@ function WhatWeDo() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeader
           eyebrow="What we do"
-          title="Three systems. Pick the one that fits where you are."
-          subtitle="Each tier builds on the last. Start where the leakage is, scale into growth."
+          title="DFY Workflows is a consulting agency that builds and integrates custom, automated systems that save time and multiply revenue."
+          subtitle="Three levels. Pick the one that fits where you are."
         />
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {tiers.map((t) => (
