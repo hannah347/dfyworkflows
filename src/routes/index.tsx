@@ -256,10 +256,10 @@ function FeatureIcons() {
     { icon: MessageSquare, label: "SMS + chat" },
     { icon: CalendarCheck, label: "Reminders" },
     { icon: Star, label: "Review capture" },
-    { icon: Repeat, label: "Win-back" },
-    { icon: Gift, label: "Birthday offers" },
+    { icon: Repeat, label: "Client win-back" },
+    { icon: Gift, label: "Birthday/anniversary" },
     { icon: Users, label: "Referrals" },
-    { icon: Globe, label: "Landing pages" },
+    { icon: Globe, label: "Landing page" },
     { icon: BarChart3, label: "Reporting" },
     { icon: Bot, label: "AI receptionist" },
   ];
@@ -374,22 +374,24 @@ function SocialProof() {
 function Pricing() {
   const rows = [
     ["Missed-call text-back", true, true, true],
-    ["SMS + chat widget", true, true, true],
-    ["Reminders & confirmations", true, true, true],
-    ["Review automation", true, true, true],
-    ["Win-back campaigns", false, true, true],
+    ["Two-way SMS + web chat", true, true, true],
+    ["Appointment reminders & confirmations", true, true, true],
+    ["Google review requests", true, true, true],
+    ["Client win-back campaigns", true, true, true],
+    ["Birthday/anniversary offers", false, true, true],
     ["Referral automation", false, true, true],
-    ["Lead nurture", false, true, true],
-    ["Landing page", false, true, true],
+    ["Lead nurture sequence", false, true, true],
+    ["Basic website or landing page", false, true, true],
     ["Custom website + e-commerce", false, false, true],
     ["Paid ad funnels", false, false, true],
     ["AI receptionist", false, false, true],
     ["Custom dashboard + quarterly strategy", false, false, true],
   ];
   const tiers = [
-    { name: "Foundation", price: "$497", sub: "+ $297/mo" },
-    { name: "Growth", price: "$997", sub: "+ $697/mo", highlight: true },
-    { name: "Full System", price: "$1,997", sub: "+ $1,297/mo" },
+    { name: "Essentials", price: "$497", sub: "+ $297/mo" },
+    { name: "Growth + Retention", price: "$997", sub: "
+ "+ $497/mo", highlight: true },
+    { name: "Scaling Partner", price: "$1,997", sub: "+ $1,297/mo" },
   ];
   return (
     <section id="pricing" className="py-24 md:py-32 bg-surface border-y border-border">
@@ -397,7 +399,7 @@ function Pricing() {
         <SectionHeader
           eyebrow="Packages"
           title="Transparent pricing. Compare at a glance."
-          subtitle="Setup covers install and go-live. Monthly covers hosting, comms, and ongoing tuning."
+          subtitle="Setup covers build and integration. Monthly covers hosting, comms, and ongoing tuning."
         />
         <div className="mt-14 rounded-2xl border border-border bg-card overflow-hidden">
           <div className="grid grid-cols-4 border-b border-border">
