@@ -33,7 +33,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Booking, retention, and growth automation installed for you. From missed-call text-back to full studio systems.",
+          "We install the booking, retention, and growth automations studios need — done for you. Stop losing money to missed calls, no-shows, and cold leads.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

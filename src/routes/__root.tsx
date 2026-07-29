@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "DFY Workflows — Done-For-You Automation for Studios" },
+      { name: "description", content: "We install the booking, retention, and growth automations studios need — done for you. Stop losing money to missed calls, no-shows, and cold leads." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "DFY Workflows — Done-For-You Automation for Studios" },
+      { property: "og:description", content: "We install the booking, retention, and growth automations studios need — done for you. Stop losing money to missed calls, no-shows, and cold leads." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "DFY Workflows — Done-For-You Automation for Studios" },
+      { name: "twitter:description", content: "We install the booking, retention, and growth automations studios need — done for you. Stop losing money to missed calls, no-shows, and cold leads." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c10d966e-1742-4ec4-abe6-5f98a0c1e40a/id-preview-fdd2fbac--faad5f4b-49dc-4cb6-a439-c88a99802a74.lovable.app-1785353213134.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c10d966e-1742-4ec4-abe6-5f98a0c1e40a/id-preview-fdd2fbac--faad5f4b-49dc-4cb6-a439-c88a99802a74.lovable.app-1785353213134.png" },
     ],
     links: [
       {
