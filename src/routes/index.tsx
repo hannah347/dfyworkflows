@@ -389,8 +389,7 @@ function Pricing() {
   ];
   const tiers = [
     { name: "Essentials", price: "$497", sub: "+ $297/mo" },
-    { name: "Growth + Retention", price: "$997", sub: "
- "+ $497/mo", highlight: true },
+    { name: "Growth + Retention", price: "$997", sub: "+ $497/mo", highlight: true },
     { name: "Scaling Partner", price: "$1,997", sub: "+ $1,297/mo" },
   ];
   return (
