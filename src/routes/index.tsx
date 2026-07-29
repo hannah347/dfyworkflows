@@ -105,13 +105,13 @@ function Hero() {
       <div className="mx-auto max-w-6xl px-6 pt-24 pb-28 md:pt-32 md:pb-36 text-center">
         <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground mb-8">
           <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-          Done-for-you automation for studios & service businesses
+          Done-for-you automated systems
         </div>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-[1.05]">
-          Stop losing money to <span className="text-primary">missed calls, no-shows, and cold leads.</span>
+          Multiply revenue, retention and growth <span className="text-primary">with less work</span>
         </h1>
         <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-          We install the booking, retention, and growth automations your studio needs — end-to-end, done for you. No dashboards to babysit. No zaps to duct-tape.
+          We install fully custom automations, landing pages and CRMs your business needs — end-to-end, done for you. No dashboards to babysit. No zaps to duct-tape.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <a
@@ -131,7 +131,7 @@ function Hero() {
           {[
             { k: "30%+", v: "fewer no-shows" },
             { k: "2-4x", v: "review volume" },
-            { k: "<14 days", v: "to go live" },
+            { k: "< 72 hours", v: "to go live" },
           ].map((s) => (
             <div key={s.v} className="rounded-lg border border-border bg-card/60 backdrop-blur px-4 py-3">
               <div className="text-2xl font-bold font-display text-primary">{s.k}</div>
@@ -148,7 +148,7 @@ function WhatWeDo() {
   const tiers = [
     {
       name: "Essentials",
-      price: "$497 setup · $297/mo",
+      price: "\n",
       tag: "Level 1",
       for: "Solo practitioners or 1–2 person businesses who are losing bookings to basic communication gaps.",
       features: [
@@ -163,7 +163,7 @@ function WhatWeDo() {
     },
     {
       name: "Growth + Retention",
-      price: "$997 setup · $497/mo",
+      price: "\n",
       tag: "Level 2 · Most popular",
       highlight: true,
       for: "Established businesses that have steady traffic but no system for retention or referrals.",
@@ -179,7 +179,7 @@ function WhatWeDo() {
     },
     {
       name: "Scaling Partner",
-      price: "$1,997 setup · $1,297+/mo",
+      price: "\n",
       tag: "Level 3",
       for: "Multi-location or higher-revenue businesses ready to run marketing like a real growth channel, not an afterthought.",
       features: [
@@ -200,8 +200,8 @@ function WhatWeDo() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeader
           eyebrow="What we do"
-          title="DFY Workflows is a consulting agency that builds and integrates custom, automated systems that save time and multiply revenue."
-          subtitle="Three levels. Pick the one that fits where you are."
+          title="DFY Workflows is an automation agency that builds and integrates custom, automated systems that save time and multiply revenue."
+          subtitle="Three levels. Pick the one that fits."
         />
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {tiers.map((t) => (
@@ -296,7 +296,7 @@ function HowItWorks() {
     },
     {
       icon: Rocket,
-      title: "3. Go live in <14 days",
+      title: "3. Go live in < 72 hours",
       desc: "You get a walkthrough, a runbook, and monthly reporting. We keep it running — you take the calls.",
     },
   ];
@@ -305,7 +305,7 @@ function HowItWorks() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeader
           eyebrow="How it works"
-          title="From audit to live automations in under two weeks."
+          title="From audit to live automations in under 72 hours."
         />
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {steps.map(({ icon: Icon, title, desc }) => (
