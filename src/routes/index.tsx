@@ -109,7 +109,7 @@ function Hero() {
         </div>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-[1.05]">
           More profit,&nbsp;less work.
-          <span className="text-primary">Simple.</span>
+          <span className="text-foreground">Simple.</span>
         </h1>
         <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
           We install fully custom automations, landing pages and CRMs your business needs — end-to-end, done for you. No dashboards to babysit. No zaps to duct-tape.
