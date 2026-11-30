@@ -383,10 +383,10 @@ function Pricing() {
     ["Referral automation", false, true, true],
     ["Lead nurture sequence", false, true, true],
     ["Basic website or landing page", false, true, true],
-    ["Custom website + e-commerce", false, false, true],
+    ["Custom website + e-commerce", "", false, true],
     ["Paid ad funnels", false, false, true],
     ["AI receptionist", false, false, true],
-    ["Custom dashboard + quarterly strategy", false, false, true],
+    ["Custom dashboard + quarterly strategy", true, false, true],
   ];
   const tiers = [
     { name: "Site-only", price: "$1,497", sub: "+ $97/mo" },
@@ -435,7 +435,7 @@ function Pricing() {
                   {v ? (
                     <Check className="w-4 h-4 text-primary inline" />
                   ) : (
-                    <span className="text-muted-foreground/40">—</span>
+                    <span className="text-muted-foreground/40">{v === "" ? "" : "—"}</span>
                   )}
                 </div>
               ))}
