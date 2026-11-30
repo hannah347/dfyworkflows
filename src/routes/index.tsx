@@ -108,7 +108,7 @@ function Hero() {
           Done-for-you automated systems
         </div>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-[1.05]">
-          More profit,&nbsp;less work.
+          More profit,&nbsp;<span className="text-primary">less work</span>.
           <span className="text-foreground">{"\n"}Simple.</span>
         </h1>
         <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
